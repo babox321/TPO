@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Conectate con estudiantes y coordiná tu próximo espacio de estudio."
+    />
+    <title>Mensajes | NIDO</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Open+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+    <script src="../assets/js/main.js" defer></script>
+  </head>
+  <body class="cuerpo-aplicacion">
+    <div class="pantalla-aplicacion pantalla-mensajes">
+      <header class="encabezado-aplicacion">
+        <a class="marca-nido" href="landing-page.html" aria-label="NIDO, inicio">
+          <img src="../assets/Img/LOGO.jpg" alt="" />
+          <span>NIDO</span>
+        </a>
+        <div class="acciones-encabezado">
+          <button class="boton-icono-encabezado" type="button" aria-label="Notificaciones">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9ZM10 21h4" />
+            </svg>
+          </button>
+          <a class="enlace-perfil" href="Perfil.html" aria-label="Ir a mi perfil">C</a>
+        </div>
+      </header>
+
+      <main class="contenido-principal-mensajes container-fluid" aria-labelledby="social-title">
+        <div class="contenedor-mensajes">
+          <div class="encabezado-bandeja-mensajes">
+            <h1 id="social-title">Bandeja de Entrada</h1>
+            <button class="boton-nueva-conversacion" id="social-new-chat" type="button">
+              <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+                <path d="M3 4.5h14v10H9l-5 3v-3H3v-10Z" />
+                <path d="M10 7v5m-2.5-2.5h5" />
+              </svg>
+              Nuevo chat
+            </button>
+          </div>
+
+          <form class="buscador-conversaciones" id="social-search-form" role="search">
+            <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+              <circle cx="8.8" cy="8.8" r="5.8" />
+              <path d="m13.2 13.2 4 4" />
+            </svg>
+            <input
+              id="social-search-input"
+              type="search"
+              placeholder="Buscar chats, estudiantes o materias..."
+              aria-label="Buscar chats, estudiantes o materias"
+              aria-describedby="social-results-status"
+            />
+          </form>
+
+          <div class="lista-filtros-conversaciones" role="group" aria-label="Filtrar conversaciones">
+            <button class="boton-filtro-conversacion filtro-conversacion-activo" type="button" data-conversation-filter="all" aria-pressed="true">
+              Todos
+            </button>
+            <button class="boton-filtro-conversacion" type="button" data-conversation-filter="direct" aria-pressed="false">
+              Directos (DMs)
+            </button>
+            <button class="boton-filtro-conversacion" type="button" data-conversation-filter="group" aria-pressed="false">
+              Grupos de estudio
+            </button>
+          </div>
+
+          <section class="seccion-contactos-en-linea" aria-labelledby="social-online-title">
+            <div class="encabezado-contactos-en-linea">
+              <h2 id="social-online-title">
+                <span aria-hidden="true"></span>
+                Coordinando ahora en campus
+              </h2>
+              <span>18 en línea</span>
+            </div>
+            <div class="lista-contactos-en-linea">
+              <button class="boton-contacto-en-linea" type="button" data-online-name="Lucía Benítez">
+                <span class="avatar-contacto-en-linea">
+                  <img
+                    src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=80"
+                    alt=""
+                    loading="lazy"
+                  />
+                  <span></span>
+                </span>
+                <span class="nombre-contacto-en-linea">Lucía</span>
+                <span class="ubicacion-contacto-en-linea">Biblio Central</span>
+              </button>
+              <button class="boton-contacto-en-linea" type="button" data-online-name="Mateo Fernández">
+                <span class="avatar-contacto-en-linea">
+                  <img
+                    src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=80"
+                    alt=""
+                    loading="lazy"
+                  />
+                  <span></span>
+                </span>
+                <span class="nombre-contacto-en-linea">Mateo</span>
+                <span class="ubicacion-contacto-en-linea">Café Martínez</span>
+              </button>
+              <button class="boton-contacto-en-linea" type="button" data-online-name="Valen Sosa">
+                <span class="avatar-contacto-en-linea">
+                  <img
+                    src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=80"
+                    alt=""
+                    loading="lazy"
+                  />
+                  <span></span>
+                </span>
+                <span class="nombre-contacto-en-linea">Valen</span>
+                <span class="ubicacion-contacto-en-linea">Mesa FADU</span>
+              </button>
+              <button class="boton-contacto-en-linea" type="button" data-online-name="Julián Pérez">
+                <span class="avatar-contacto-en-linea">
+                  <img
+                    src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=80"
+                    alt=""
+                    loading="lazy"
+                  />
+                  <span></span>
+                </span>
+                <span class="nombre-contacto-en-linea">Julián</span>
+                <span class="ubicacion-contacto-en-linea">Espacio Silen</span>
+              </button>
+            </div>
+          </section>
+
+          <section class="seccion-conversaciones" aria-labelledby="social-conversations-title">
+            <div class="encabezado-conversaciones">
+              <h2 id="social-conversations-title">Conversaciones</h2>
+              <button type="button" id="social-mark-read">Marcar leídos</button>
+            </div>
+
+            <div class="row g-2 grilla-conversaciones" id="social-conversation-grid">
+              <article
+                class="col-12 col-md-6 columna-conversacion"
+                data-conversation
+                data-conversation-type="group"
+                data-conversation-name="Grupo Álgebra II FIUBA Sofía"
+              >
+                <a class="tarjeta-conversacion conversacion-no-leida" href="Conversacion.html?conversation=group-algebra-fiuba">
+                  <div class="avatar-conversacion avatar-conversacion--grupo" aria-hidden="true">
+                    <span>Σ</span>
+                    <small>FIUBA</small>
+                  </div>
+                  <div class="contenido-tarjeta-conversacion">
+                    <div class="encabezado-tarjeta-conversacion">
+                      <h3>Grupo Álgebra II - FIUBA</h3>
+                      <time datetime="14:22">14:22</time>
+                    </div>
+                    <p class="vista-previa-mensaje">
+                      <strong>Sofía:</strong> ¿Nos vemos en la mesa del fondo?
+                    </p>
+                    <span class="ubicacion-conversacion">
+                      <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                        <path d="M13 6.5c0 3.5-5 8-5 8s-5-4.5-5-8a5 5 0 1 1 10 0Z" />
+                        <circle cx="8" cy="6.5" r="1.5" />
+                      </svg>
+                      Biblio Central - Silencioso
+                    </span>
+                  </div>
+                  <span class="contador-mensajes-no-leidos" data-unread-badge role="img" aria-label="2 mensajes sin leer">2</span>
+                </a>
+              </article>
+
+              <article
+                class="col-12 col-md-6 columna-conversacion"
+                data-conversation
+                data-conversation-type="direct"
+                data-conversation-name="Lucas Benítez"
+              >
+                <a class="tarjeta-conversacion conversacion-no-leida" href="Conversacion.html?conversation=lucas-benitez">
+                  <span class="avatar-conversacion avatar-conversacion--persona">
+                    <img
+                      src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=80"
+                      alt=""
+                      loading="lazy"
+                    />
+                    <span class="sigla-universidad-conversacion">Med</span>
+                  </span>
+                  <div class="contenido-tarjeta-conversacion">
+                    <div class="encabezado-tarjeta-conversacion">
+                      <h3>Lucas Benítez</h3>
+                      <time datetime="12:05">12:05</time>
+                    </div>
+                    <p class="vista-previa-mensaje">Dale, llevo la zapatilla con enchufes...</p>
+                    <span class="ubicacion-conversacion">
+                      <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                        <path d="M13 6.5c0 3.5-5 8-5 8s-5-4.5-5-8a5 5 0 1 1 10 0Z" />
+                        <circle cx="8" cy="6.5" r="1.5" />
+                      </svg>
+                      Café Universitario
+                    </span>
+                  </div>
+                  <span class="contador-mensajes-no-leidos" data-unread-badge role="img" aria-label="1 mensaje sin leer">1</span>
+                </a>
+              </article>
+
+              <article
+                class="col-12 col-md-6 columna-conversacion"
+                data-conversation
+                data-conversation-type="direct"
+                data-conversation-name="Camila Rossi"
+              >
+                <a class="tarjeta-conversacion" href="Conversacion.html?conversation=camila-rossi">
+                  <span class="avatar-conversacion avatar-conversacion--persona">
+                    <img
+                      src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=80"
+                      alt=""
+                      loading="lazy"
+                    />
+                    <span class="sigla-universidad-conversacion">FADU</span>
+                  </span>
+                  <div class="contenido-tarjeta-conversacion">
+                    <div class="encabezado-tarjeta-conversacion">
+                      <h3>Camila Rossi</h3>
+                      <time datetime="2026-11-24">Ayer</time>
+                    </div>
+                    <p class="vista-previa-mensaje">
+                      <span class="indicador-lectura-mensaje" role="img" aria-label="Leído">✓✓</span>
+                      Genial, ya reservé la mesa para 4...
+                    </p>
+                    <span class="ubicacion-conversacion">
+                      <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                        <path d="M13 6.5c0 3.5-5 8-5 8s-5-4.5-5-8a5 5 0 1 1 10 0Z" />
+                        <circle cx="8" cy="6.5" r="1.5" />
+                      </svg>
+                      Cowork Campus - Mesa 4
+                    </span>
+                  </div>
+                  <svg class="flecha-conversacion" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                    <path d="m6 3 5 5-5 5" />
+                  </svg>
+                </a>
+              </article>
+            </div>
+
+            <p class="estado-sin-conversaciones" id="social-empty-state" hidden>
+              No encontramos conversaciones con esos datos.
+            </p>
+            <p class="estado-resultados-conversaciones visually-hidden" id="social-results-status" role="status" aria-live="polite"></p>
+          </section>
+        </div>
+      </main>
+
+      <footer class="pie-aplicacion">
+        <nav class="navegacion-inferior navegacion-inferior-mensajes" aria-label="Navegación principal">
+          <a class="enlace-navegacion-inferior" href="landing-page.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m4 10 8-7 8 7v10h-6v-6h-4v6H4V10Z" /></svg>
+            <span>Inicio</span>
+          </a>
+          <a class="enlace-navegacion-inferior" href="Explora.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" /><path d="m15.7 8.3-2.2 5.2-5.2 2.2 2.2-5.2 5.2-2.2Z" /></svg>
+            <span>Explorar</span>
+          </a>
+          <a class="enlace-navegacion-inferior pagina-activa" href="Social.html" aria-current="page">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16v12H9l-5 4V5Z" /><path d="M8 9h8m-8 4h5" /></svg>
+            <span>Mensajes</span>
+          </a>
+          <a class="enlace-navegacion-inferior" href="Favoritos.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 4h12v17l-6-4-6 4V4Z" /></svg>
+            <span>Favoritos</span>
+          </a>
+          <a class="enlace-navegacion-inferior" href="Perfil.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4" /><path d="M4 21v-2a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v2H4Z" /></svg>
+            <span>Perfil</span>
+          </a>
+        </nav>
+      </footer>
+    </div>
+
+    <dialog class="dialogo-nueva-conversacion" id="social-new-chat-dialog" aria-labelledby="social-dialog-title">
+      <form class="formulario-nueva-conversacion" id="social-new-chat-form" novalidate>
+        <div class="encabezado-dialogo-conversacion">
+          <h2 id="social-dialog-title">Nuevo chat</h2>
+          <button class="boton-cerrar-dialogo-conversacion" type="button" id="social-dialog-close" aria-label="Cerrar">
+            <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+              <path d="m3 3 10 10M13 3 3 13" />
+            </svg>
+          </button>
+        </div>
+        <label for="social-recipient">Estudiante</label>
+        <input id="social-recipient" name="recipient" type="text" autocomplete="off" placeholder="Nombre del estudiante" />
+        <label for="social-message">Mensaje</label>
+        <textarea id="social-message" name="message" rows="3" maxlength="500" placeholder="Escribí un mensaje..."></textarea>
+        <p class="mensaje-estado-dialogo" id="social-dialog-feedback" role="alert" aria-live="assertive" hidden></p>
+        <button class="boton-iniciar-conversacion" type="submit">Iniciar conversación</button>
+      </form>
+    </dialog>
+  </body>
+</html>

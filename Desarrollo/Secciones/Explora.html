@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Encontrá espacios para estudiar con Wi-Fi rápido, enchufes y distintos niveles de ruido."
+    />
+    <title>Explorar lugares | NIDO</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Open+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+    <script src="../assets/js/main.js" defer></script>
+  </head>
+  <body class="cuerpo-aplicacion">
+    <div class="pantalla-aplicacion pantalla-resultados">
+      <header class="encabezado-aplicacion">
+        <a class="marca-nido" href="landing-page.html" aria-label="NIDO, inicio">
+          <img src="../assets/Img/LOGO.jpg" alt="" />
+          <span>NIDO</span>
+        </a>
+        <div class="acciones-encabezado">
+          <button class="boton-icono-encabezado" type="button" aria-label="Notificaciones">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9ZM10 21h4" />
+            </svg>
+          </button>
+          <a class="enlace-perfil" href="Perfil.html" aria-label="Ir a mi perfil">C</a>
+        </div>
+      </header>
+
+      <main class="contenido-principal-resultados container-fluid" aria-labelledby="results-title">
+        <h1 class="visually-hidden" id="results-title">Lugares para estudiar</h1>
+        <div class="contenedor-resultados">
+          <form class="buscador-ubicacion" id="results-search-form" role="search">
+            <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+              <circle cx="8.8" cy="8.8" r="5.8" />
+              <path d="m13.2 13.2 4 4" />
+            </svg>
+            <input
+              id="results-search"
+              type="search"
+              placeholder="Palermo / Ciudad Universitaria"
+              aria-label="Buscar zona o lugar"
+              aria-describedby="results-count"
+            />
+            <button type="button" id="results-search-clear" aria-label="Limpiar búsqueda">
+              <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                <path d="m4 4 8 8m0-8-8 8" />
+              </svg>
+            </button>
+          </form>
+
+          <div class="barra-herramientas-resultados">
+            <label class="selector-orden-resultados">
+              <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                <path d="M4 3v10m0 0L1.5 10.5M4 13l2.5-2.5M8 4h6M8 8h4m-4 4h2" />
+              </svg>
+              <span>Ordenar:</span>
+              <select id="results-sort-select" aria-label="Ordenar lugares">
+                <option value="distance">Más cercanos</option>
+                <option value="rating">Mejor valorados</option>
+                <option value="noise">Menos ruido</option>
+                <option value="wifi">Wi-Fi más rápido</option>
+              </select>
+              <svg class="flecha-selector-orden" viewBox="0 0 12 12" aria-hidden="true" focusable="false">
+                <path d="m3 4.5 3 3 3-3" />
+              </svg>
+            </label>
+            <a class="enlace-filtros-resultados" href="Filtros.html?return=explora">
+              <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                <path d="M2 4h12M2 8h12M2 12h12M5 2v4m6 0v4m-3 0v4" />
+                <circle cx="5" cy="4" r="1.2" />
+                <circle cx="11" cy="8" r="1.2" />
+                <circle cx="8" cy="12" r="1.2" />
+              </svg>
+              Filtros
+              <span class="contador-filtros-resultados" id="results-filter-count">3</span>
+            </a>
+          </div>
+
+          <div class="grupo-filtros-rapidos" role="group" aria-label="Filtros rápidos">
+            <button class="boton-filtro-rapido filtro-rapido-activo" type="button" data-result-filter="quiet" aria-pressed="true">
+              <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                <path d="M2 6v4h3l4 3V3L5 6H2Zm9-1a4 4 0 0 1 0 6M2 2l12 12" />
+              </svg>
+              Silencioso
+              <span aria-hidden="true">×</span>
+            </button>
+            <button class="boton-filtro-rapido filtro-rapido-activo" type="button" data-result-filter="outlets" aria-pressed="true">
+              <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                <path d="M5 2v4m6-4v4M3.5 6h9v1a4.5 4.5 0 0 1-4 4.5V14h-1v-2.5a4.5 4.5 0 0 1-4-4.5V6Z" />
+              </svg>
+              Muchos enchufes
+              <span aria-hidden="true">×</span>
+            </button>
+            <button class="boton-filtro-rapido filtro-rapido-activo" type="button" data-result-filter="wifi" aria-pressed="true">
+              <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                <path d="M1.5 5.5a10 10 0 0 1 13 0M4 8a6.2 6.2 0 0 1 8 0m-5.8 2.5a2.8 2.8 0 0 1 3.6 0M8 13h.01" />
+              </svg>
+              Wi-Fi &gt; 150
+              <span aria-hidden="true">×</span>
+            </button>
+          </div>
+
+          <p class="cantidad-resultados" id="results-count" role="status" aria-live="polite">
+            3 lugares encontrados
+          </p>
+
+          <div class="row g-3 grilla-lugares-resultados" id="results-place-grid">
+            <article
+              class="col-12 col-md-6 col-lg-4"
+              data-result-card
+              data-place-id="atelier-cafe-study-loft"
+              data-name="Atelier Café Study Loft"
+              data-location="Gorriti 4920 Palermo"
+              data-amenities="quiet outlets wifi"
+              data-place-activities="solo outlet"
+              data-noise="silent"
+              data-power="seat"
+              data-furniture="individual group"
+              data-distance="400"
+              data-rating="4.8"
+              data-noise-level="32"
+              data-wifi="180"
+            >
+              <div class="tarjeta-lugar">
+                <div class="contenedor-imagen-lugar">
+                  <img
+                    class="imagen-lugar"
+                    src="https://images.unsplash.com/photo-1493857671505-72967e2e2760?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+                    alt="Café luminoso con mesas de estudio, plantas y ventanales"
+                    loading="lazy"
+                  />
+                  <span class="insignia-lugar-verificado">
+                    <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                      <path d="M8 1.5 9.5 3l2.1-.1.7 2 1.8 1.2-.6 2 .6 2-1.8 1.2-.7 2-2.1-.1L8 14.5 6.5 13l-2.1.1-.7-2L2 9.9l.6-2L2 5.9l1.7-1.2.7-2 2.1.1L8 1.5Z" />
+                      <path d="m5.4 8 1.7 1.7 3.5-3.5" />
+                    </svg>
+                    Silencioso verificado
+                  </span>
+                  <button class="boton-guardar-lugar" type="button" aria-label="Guardar Atelier Café &amp; Study Loft" aria-pressed="false">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                      <path d="M6 4.5h12v16l-6-4-6 4v-16Z" />
+                    </svg>
+                  </button>
+                  <span class="calificacion-lugar">⭐ 4.8 (120)</span>
+                  <span class="distancia-lugar">
+                    <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                      <circle cx="8" cy="6.5" r="4" />
+                      <path d="m5.2 9.4-1.2 4.6 4-2 4 2-1.2-4.6M8 4.5v2l1.5 1" />
+                    </svg>
+                    A 400m <span>•</span> Abierto hasta 22:00
+                  </span>
+                </div>
+                <div class="detalles-lugar">
+                  <h2>Atelier Café &amp; Study Loft</h2>
+                  <p class="direccion-lugar">
+                    Gorriti 4920, Palermo <span>•</span> Especial para lecturas profundas y tesis
+                  </p>
+                  <ul class="servicios-lugar" aria-label="Servicios">
+                    <li>
+                      <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                        <path d="M1.5 5.5a10 10 0 0 1 13 0M4 8a6.2 6.2 0 0 1 8 0m-5.8 2.5a2.8 2.8 0 0 1 3.6 0M8 13h.01" />
+                      </svg>
+                      Wi-Fi 180 Mbps
+                    </li>
+                    <li>
+                      <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                        <path d="M5 2v4m6-4v4M3.5 6h9v1a4.5 4.5 0 0 1-4 4.5V14h-1v-2.5a4.5 4.5 0 0 1-4-4.5V6Z" />
+                      </svg>
+                      Enchufes en todas las mesas
+                    </li>
+                    <li>
+                      <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                        <path d="M2 7h12v7H2V7Zm-1 0V4h14v3M5 10h6" />
+                      </svg>
+                      Mesas amplias
+                    </li>
+                  </ul>
+                  <div class="indicador-ruido-lugar">
+                    <div class="detalle-ruido-lugar">
+                      <span>
+                        <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                          <path d="M2 6v4h3l4 3V3L5 6H2Zm9-1a4 4 0 0 1 0 6" />
+                        </svg>
+                        Nivel de ruido: <strong>Muy bajo (32 dB)</strong>
+                      </span>
+                      <strong>Zen</strong>
+                    </div>
+                    <span class="medidor-ruido-lugar" aria-hidden="true"><span style="width: 18%"></span></span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="col-12 col-md-6 col-lg-4"
+              data-result-card
+              data-place-id="biblioteca-central-cafe-botanico"
+              data-name="Biblioteca Central Café Botánico"
+              data-location="Pabellón 2 Ciudad Universitaria"
+              data-amenities="quiet outlets wifi"
+              data-place-activities="solo outlet"
+              data-noise="soft"
+              data-power="seat"
+              data-furniture="individual group"
+              data-distance="550"
+              data-rating="4.9"
+              data-noise-level="45"
+              data-wifi="220"
+            >
+              <div class="tarjeta-lugar">
+                <div class="contenedor-imagen-lugar">
+                  <img
+                    class="imagen-lugar"
+                    src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+                    alt="Biblioteca y café con estanterías, mesas y plantas"
+                    loading="lazy"
+                  />
+                  <span class="insignia-lugar-verificado">
+                    <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                      <path d="M8 1.5 9.5 3l2.1-.1.7 2 1.8 1.2-.6 2 .6 2-1.8 1.2-.7 2-2.1-.1L8 14.5 6.5 13l-2.1.1-.7-2L2 9.9l.6-2L2 5.9l1.7-1.2.7-2 2.1.1L8 1.5Z" />
+                      <path d="m5.4 8 1.7 1.7 3.5-3.5" />
+                    </svg>
+                    Murmullo suave verificado
+                  </span>
+                  <button class="boton-guardar-lugar" type="button" aria-label="Guardar Biblioteca Central &amp; Café Botánico" aria-pressed="false">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                      <path d="M6 4.5h12v16l-6-4-6 4v-16Z" />
+                    </svg>
+                  </button>
+                  <span class="calificacion-lugar">⭐ 4.9 (184)</span>
+                  <span class="distancia-lugar">
+                    <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                      <circle cx="8" cy="6.5" r="4" />
+                      <path d="m5.2 9.4-1.2 4.6 4-2 4 2-1.2-4.6M8 4.5v2l1.5 1" />
+                    </svg>
+                    A 550m <span>•</span> Abierto hasta 21:00
+                  </span>
+                </div>
+                <div class="detalles-lugar">
+                  <h2>Biblioteca Central &amp; Café Botánico</h2>
+                  <p class="direccion-lugar">
+                    Pabellón 2, Ciudad Universitaria <span>•</span> Café filtrado y lectura tranquila
+                  </p>
+                  <ul class="servicios-lugar" aria-label="Servicios">
+                    <li>
+                      <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                        <path d="M1.5 5.5a10 10 0 0 1 13 0M4 8a6.2 6.2 0 0 1 8 0m-5.8 2.5a2.8 2.8 0 0 1 3.6 0M8 13h.01" />
+                      </svg>
+                      Wi-Fi 220 Mbps
+                    </li>
+                    <li>
+                      <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                        <path d="M5 2v4m6-4v4M3.5 6h9v1a4.5 4.5 0 0 1-4 4.5V14h-1v-2.5a4.5 4.5 0 0 1-4-4.5V6Z" />
+                      </svg>
+                      Enchufes en todas las mesas
+                    </li>
+                    <li>
+                      <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                        <path d="M2 7h12v7H2V7Zm-1 0V4h14v3M5 10h6" />
+                      </svg>
+                      Mesas individuales
+                    </li>
+                  </ul>
+                  <div class="indicador-ruido-lugar">
+                    <div class="detalle-ruido-lugar">
+                      <span>
+                        <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                          <path d="M2 6v4h3l4 3V3L5 6H2Zm9-1a4 4 0 0 1 0 6" />
+                        </svg>
+                        Nivel de ruido: <strong>Suave (45 dB)</strong>
+                      </span>
+                      <strong>Zen</strong>
+                    </div>
+                    <span class="medidor-ruido-lugar" aria-hidden="true"><span style="width: 15%"></span></span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="col-12 col-md-6 col-lg-4"
+              data-result-card
+              data-place-id="patio-verde-cowork-cafe"
+              data-name="Patio Verde Cowork Café"
+              data-location="Honduras 5400 Palermo"
+              data-amenities="quiet outlets wifi"
+              data-place-activities="solo group outlet"
+              data-noise="silent"
+              data-power="seat general"
+              data-furniture="individual group"
+              data-distance="650"
+              data-rating="4.7"
+              data-noise-level="38"
+              data-wifi="300"
+            >
+              <div class="tarjeta-lugar">
+                <div class="contenedor-imagen-lugar">
+                  <img
+                    class="imagen-lugar"
+                    src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+                    alt="Café con mesas de trabajo, luz natural y plantas"
+                    loading="lazy"
+                  />
+                  <span class="insignia-lugar-verificado">
+                    <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                      <path d="M8 1.5 9.5 3l2.1-.1.7 2 1.8 1.2-.6 2 .6 2-1.8 1.2-.7 2-2.1-.1L8 14.5 6.5 13l-2.1.1-.7-2L2 9.9l.6-2L2 5.9l1.7-1.2.7-2 2.1.1L8 1.5Z" />
+                      <path d="m5.4 8 1.7 1.7 3.5-3.5" />
+                    </svg>
+                    Silencioso verificado
+                  </span>
+                  <button class="boton-guardar-lugar" type="button" aria-label="Guardar Patio Verde Cowork Café" aria-pressed="false">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                      <path d="M6 4.5h12v16l-6-4-6 4v-16Z" />
+                    </svg>
+                  </button>
+                  <span class="calificacion-lugar">⭐ 4.7 (86)</span>
+                  <span class="distancia-lugar">
+                    <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                      <circle cx="8" cy="6.5" r="4" />
+                      <path d="m5.2 9.4-1.2 4.6 4-2 4 2-1.2-4.6M8 4.5v2l1.5 1" />
+                    </svg>
+                    A 650m <span>•</span> Abierto hasta 23:00
+                  </span>
+                </div>
+                <div class="detalles-lugar">
+                  <h2>Patio Verde Cowork Café</h2>
+                  <p class="direccion-lugar">
+                    Honduras 5400, Palermo <span>•</span> Espacios individuales y mesas grupales
+                  </p>
+                  <ul class="servicios-lugar" aria-label="Servicios">
+                    <li>
+                      <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                        <path d="M1.5 5.5a10 10 0 0 1 13 0M4 8a6.2 6.2 0 0 1 8 0m-5.8 2.5a2.8 2.8 0 0 1 3.6 0M8 13h.01" />
+                      </svg>
+                      Wi-Fi 300 Mbps
+                    </li>
+                    <li>
+                      <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                        <path d="M5 2v4m6-4v4M3.5 6h9v1a4.5 4.5 0 0 1-4 4.5V14h-1v-2.5a4.5 4.5 0 0 1-4-4.5V6Z" />
+                      </svg>
+                      Enchufes en todas las mesas
+                    </li>
+                    <li>
+                      <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                        <path d="M2 7h12v7H2V7Zm-1 0V4h14v3M5 10h6" />
+                      </svg>
+                      Mesas grupales amplias
+                    </li>
+                  </ul>
+                  <div class="indicador-ruido-lugar">
+                    <div class="detalle-ruido-lugar">
+                      <span>
+                        <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                          <path d="M2 6v4h3l4 3V3L5 6H2Zm9-1a4 4 0 0 1 0 6" />
+                        </svg>
+                        Nivel de ruido: <strong>Muy bajo (38 dB)</strong>
+                      </span>
+                      <strong>Zen</strong>
+                    </div>
+                    <span class="medidor-ruido-lugar" aria-hidden="true"><span style="width: 23%"></span></span>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+          <p class="estado-sin-resultados" id="results-empty-state" hidden>
+            No encontramos lugares con esos criterios. Probá cambiar la búsqueda o los filtros.
+          </p>
+        </div>
+      </main>
+
+      <footer class="pie-aplicacion">
+        <nav class="navegacion-inferior" aria-label="Navegación principal">
+          <a class="enlace-navegacion-inferior" href="landing-page.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m4 10 8-7 8 7v10h-6v-6h-4v6H4V10Z" /></svg>
+            <span>Inicio</span>
+          </a>
+          <a class="enlace-navegacion-inferior pagina-activa" href="Explora.html" aria-current="page">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" /><path d="m15.7 8.3-2.2 5.2-5.2 2.2 2.2-5.2 5.2-2.2Z" /></svg>
+            <span>Explorar</span>
+          </a>
+          <a class="enlace-navegacion-inferior" href="Social.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16v12H9l-5 4V5Z" /><path d="M8 9h8m-8 4h5" /></svg>
+            <span>Mensajes</span>
+          </a>
+          <a class="enlace-navegacion-inferior" href="Favoritos.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 4h12v17l-6-4-6 4V4Z" /></svg>
+            <span>Favoritos</span>
+          </a>
+          <a class="enlace-navegacion-inferior" href="Perfil.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4" /><path d="M4 21v-2a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v2H4Z" /></svg>
+            <span>Perfil</span>
+          </a>
+        </nav>
+      </footer>
+    </div>
+  </body>
+</html>

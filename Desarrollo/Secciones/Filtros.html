@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Personalizá los filtros para encontrar tu próximo lugar de estudio."
+    />
+    <title>Filtros | NIDO</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Open+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+    <script src="../assets/js/main.js" defer></script>
+  </head>
+  <body class="cuerpo-filtros">
+    <div class="pantalla-filtros">
+      <header class="encabezado-filtros">
+        <nav class="navegacion-encabezado-filtros" aria-label="Volver a explorar">
+          <a class="enlace-volver-filtros" href="Explora.html" aria-label="Volver a explorar">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="m14.5 5-7 7 7 7M8 12h12" />
+            </svg>
+          </a>
+        </nav>
+        <h1>Detalle Del Espacio</h1>
+        <div class="acciones-encabezado-filtros">
+          <button class="boton-compartir-filtros" type="button" aria-label="Compartir" data-filters-share>
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <circle cx="18" cy="5" r="2.5" />
+              <circle cx="6" cy="12" r="2.5" />
+              <circle cx="18" cy="19" r="2.5" />
+              <path d="m8.2 10.8 7.6-4.6m-7.6 7 7.6 4.6" />
+            </svg>
+          </button>
+          <a class="enlace-perfil-filtros" href="Perfil.html" aria-label="Ir a mi perfil">C</a>
+        </div>
+      </header>
+
+      <main class="contenido-principal-filtros container" aria-labelledby="filters-title">
+        <form class="formulario-filtros" id="place-filters-form">
+          <h2 class="titulo-filtros" id="filters-title">Filtrar lugares</h2>
+          <div class="row g-3 grilla-secciones-filtros">
+            <section class="col-12 seccion-filtros" aria-labelledby="filters-activity-title">
+              <div class="encabezado-seccion-filtros">
+                <h3 id="filters-activity-title">
+                  <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                    <circle cx="8" cy="5" r="2.5" />
+                    <path d="M2.5 14v-1a5.5 5.5 0 0 1 11 0v1H2.5Z" />
+                  </svg>
+                  Tipo de actividad
+                </h3>
+                <span>Multiselección</span>
+              </div>
+              <div class="lista-opciones-filtro" role="group" aria-labelledby="filters-activity-title">
+                <button class="opcion-filtro opcion-seleccionada" type="button" data-filter-choice="activity" data-value="solo" aria-pressed="true">
+                Estudiar solo 
+                </button>
+                <button class="opcion-filtro" type="button" data-filter-choice="activity" data-value="group" aria-pressed="false">
+                  <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="6" cy="5" r="2" /><circle cx="11.5" cy="6" r="1.5" /><path d="M1.5 13v-1a4.5 4.5 0 0 1 9 0v1h-9Zm10-3a3 3 0 0 1 3 3" /></svg>
+                Trabajo grupal
+                </button>
+                <button class="opcion-filtro opcion-seleccionada" type="button" data-filter-choice="activity" data-value="outlet" aria-pressed="true">
+                Usar notebook
+                </button>
+                <button class="opcion-filtro" type="button" data-filter-choice="activity" data-value="calls" aria-pressed="false">
+                  <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="1.5" y="3" width="9" height="10" rx="1.5" /><path d="m10.5 6 4-2v8l-4-2" /></svg>
+                  Llamadas / Zoom
+                </button>
+              </div>
+            </section>
+
+            <section class="col-12 col-md-6 seccion-filtros" aria-labelledby="filters-noise-title">
+              <div class="encabezado-seccion-filtros">
+                <h3 id="filters-noise-title">
+                  <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                    <path d="M2 6v4h3l4 3V3L5 6H2Zm9-1a4 4 0 0 1 0 6" />
+                  </svg>
+                  Nivel de ruido
+                </h3>
+                <span class="nota-seccion-filtros">Aislación acústica</span>
+              </div>
+              <div class="lista-opciones-ruido" role="radiogroup" aria-labelledby="filters-noise-title">
+                <button class="opcion-nivel-ruido opcion-seleccionada" type="button" role="radio" aria-checked="true" data-filter-choice="noise" data-value="silent">
+                  <span class="icono-opcion-filtro" aria-hidden="true">
+                    <svg viewBox="0 0 16 16"><path d="M2 6v4h3l4 3V3L5 6H2Zm9-1a4 4 0 0 1 0 6M2 2l12 12" /></svg>
+                  </span>
+                  <span class="texto-descriptivo-opcion">
+                    <strong>Silencio total</strong>
+                    <small>Concentración profunda (&lt;40 dB)</small>
+                  </span>
+                  <span class="indicador-seleccion-radio" aria-hidden="true"></span>
+                </button>
+                <button class="opcion-nivel-ruido" type="button" role="radio" aria-checked="false" data-filter-choice="noise" data-value="soft">
+                  <span class="icono-opcion-filtro" aria-hidden="true">
+                    <svg viewBox="0 0 16 16"><rect x="2.5" y="2.5" width="11" height="8" rx="1" /><path d="M1.5 13.5h13M6 10.5l-.5 3m5-3 .5 3" /></svg>
+                  </span>
+                  <span class="texto-descriptivo-opcion">
+                    <strong>Murmullo suave</strong>
+                    <small>Cafetería calmada (40–55 dB)</small>
+                  </span>
+                  <span class="indicador-seleccion-radio" aria-hidden="true"></span>
+                </button>
+                <button class="opcion-nivel-ruido" type="button" role="radio" aria-checked="false" data-filter-choice="noise" data-value="moderate">
+                  <span class="icono-opcion-filtro" aria-hidden="true">
+                    <svg viewBox="0 0 16 16"><circle cx="5" cy="5" r="1.5" /><circle cx="11" cy="5" r="1.5" /><path d="M1.5 13v-1a3.5 3.5 0 0 1 7 0v1h-7Zm8-1a3 3 0 0 1 5-2" /></svg>
+                  </span>
+                  <span class="texto-descriptivo-opcion">
+                    <strong>Ruido moderado</strong>
+                    <small>Interacción dinámica (&gt;55 dB)</small>
+                  </span>
+                  <span class="indicador-seleccion-radio" aria-hidden="true"></span>
+                </button>
+              </div>
+            </section>
+
+            <section class="col-12 col-md-6 seccion-filtros" aria-labelledby="filters-power-title">
+              <div class="encabezado-seccion-filtros">
+                <h3 id="filters-power-title">
+                  <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                    <path d="M5 2v4m6-4v4M3.5 6h9v1a4.5 4.5 0 0 1-4 4.5V14h-1v-2.5a4.5 4.5 0 0 1-4-4.5V6Z" />
+                  </svg>
+                  Enchufes y Batería
+                </h3>
+              </div>
+              <div class="lista-opciones-verificables" role="group" aria-labelledby="filters-power-title">
+                <button class="opcion-verificable opcion-seleccionada" type="button" role="checkbox" aria-checked="true" data-filter-choice="power" data-value="seat">
+                  <span class="icono-opcion-verificable" aria-hidden="true">
+                    <svg viewBox="0 0 16 16"><path d="M3 5v6m4-6v6M1.5 8h7m2-3v6m2-6v6m-2-3h4" /></svg>
+                  </span>
+                  Enchufes en cada mesa o asiento
+                  <span class="indicador-seleccion-verificable" aria-hidden="true">✓</span>
+                </button>
+                <button class="opcion-verificable" type="button" role="checkbox" aria-checked="false" data-filter-choice="power" data-value="general">
+                  <span class="icono-opcion-verificable" aria-hidden="true">
+                    <svg viewBox="0 0 16 16"><path d="M2 5h12M2 8h12M2 11h12" /></svg>
+                  </span>
+                  Enchufes generales disponibles
+                  <span class="indicador-seleccion-verificable" aria-hidden="true">✓</span>
+                </button>
+              </div>
+            </section>
+
+            <section class="col-12 col-md-6 seccion-filtros" aria-labelledby="filters-space-title">
+              <div class="encabezado-seccion-filtros">
+                <h3 id="filters-space-title">
+                  <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                    <path d="M2 7h12v7H2V7Zm-1 0V4h14v3M5 10h6" />
+                  </svg>
+                  Espacio y Mobiliario
+                </h3>
+              </div>
+              <div class="lista-opciones-filtro" role="group" aria-labelledby="filters-space-title">
+                <button class="opcion-filtro opcion-seleccionada" type="button" data-filter-choice="furniture" data-value="individual" aria-pressed="true">
+                Mesas individuales
+                </button>
+                <button class="opcion-filtro" type="button" data-filter-choice="furniture" data-value="group" aria-pressed="false">
+                  <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="6" /><circle cx="6" cy="7" r=".7" /><circle cx="10" cy="7" r=".7" /><path d="M5.5 10a3 3 0 0 0 5 0" /></svg>
+                Mesas grupales amplias
+                </button>
+              </div>
+            </section>
+          </div>
+          <p class="mensaje-estado-filtros visually-hidden" id="filters-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </main>
+
+      <footer class="pie-filtros">
+        <div class="acciones-pie-filtros">
+          <button class="boton-limpiar-filtros" id="filters-clear" type="button">Limpiar</button>
+          <button class="boton-aplicar-filtros" type="submit" form="place-filters-form">
+            Aplicar filtros
+            <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+              <path d="M3 8h9m-3.5-3.5L12 8l-3.5 3.5" />
+            </svg>
+          </button>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

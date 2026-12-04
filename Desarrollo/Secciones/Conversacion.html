@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Conversá y coordiná tu próximo encuentro en NIDO." />
+    <title>Conversación | NIDO</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Open+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+    <script src="../assets/js/main.js" defer></script>
+  </head>
+  <body class="cuerpo-aplicacion">
+    <div class="pantalla-aplicacion pantalla-conversacion">
+      <header class="encabezado-aplicacion">
+        <a class="marca-nido" href="landing-page.html" aria-label="NIDO, inicio">
+          <img src="../assets/Img/LOGO.jpg" alt="" />
+          <span>NIDO</span>
+        </a>
+        <div class="acciones-encabezado">
+          <button class="boton-icono-encabezado" type="button" aria-label="Notificaciones">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9ZM10 21h4" />
+            </svg>
+          </button>
+          <a class="enlace-perfil" href="Perfil.html" aria-label="Ir a mi perfil">C</a>
+        </div>
+      </header>
+
+      <main class="contenido-principal-conversacion container-fluid" aria-labelledby="conversation-title">
+        <div class="contenedor-conversacion">
+          <a class="enlace-volver-mensajes" href="Social.html">
+            <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+              <path d="m12.5 4-6 6 6 6" />
+            </svg>
+            Bandeja de entrada
+          </a>
+
+          <section class="panel-conversacion">
+            <header class="encabezado-conversacion">
+              <div class="avatar-conversacion avatar-conversacion--grupo" id="conversation-avatar" aria-hidden="true">
+                <span id="conversation-avatar-text">Σ</span>
+                <small id="conversation-avatar-label">FIUBA</small>
+              </div>
+              <div class="datos-conversacion">
+                <h1 id="conversation-title">Conversación</h1>
+                <p id="conversation-subtitle"></p>
+              </div>
+            </header>
+
+            <div class="lugar-conversacion" id="conversation-place" hidden>
+              <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                <path d="M13 6.5c0 3.5-5 8-5 8s-5-4.5-5-8a5 5 0 1 1 10 0Z" />
+                <circle cx="8" cy="6.5" r="1.5" />
+              </svg>
+              <span>
+                <strong id="conversation-place-name"></strong>
+                <small id="conversation-place-note"></small>
+              </span>
+            </div>
+
+            <div class="separador-fecha-conversacion"><span>Hoy</span></div>
+            <ol class="lista-mensajes-conversacion" id="conversation-message-list" aria-live="polite" aria-relevant="additions"></ol>
+            <p class="estado-vacio-conversacion" id="conversation-empty-state" hidden>
+              Todavía no hay mensajes. ¡Empezá la conversación!
+            </p>
+            <p class="aviso-conversacion-no-encontrada" id="conversation-not-found" hidden>
+              No encontramos esta conversación. Volvé a la bandeja para elegir otra.
+            </p>
+            <p class="visually-hidden" id="conversation-status" role="status" aria-live="polite"></p>
+
+            <form class="formulario-envio-mensaje" id="conversation-form" novalidate>
+              <label class="visually-hidden" for="conversation-message">Escribí un mensaje</label>
+              <textarea
+                id="conversation-message"
+                name="message"
+                rows="1"
+                maxlength="500"
+                placeholder="Escribí un mensaje..."
+                aria-describedby="conversation-feedback"
+              ></textarea>
+              <button type="submit" aria-label="Enviar mensaje">
+                <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+                  <path d="m17 3-6 14-2.5-6.5L2 8l15-5Z" />
+                  <path d="m8.5 10.5 4-4" />
+                </svg>
+              </button>
+            </form>
+            <p class="mensaje-estado-envio" id="conversation-feedback" role="alert" hidden></p>
+          </section>
+        </div>
+      </main>
+
+      <footer class="pie-aplicacion">
+        <nav class="navegacion-inferior" aria-label="Navegación principal">
+          <a class="enlace-navegacion-inferior" href="landing-page.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m4 10 8-7 8 7v10h-6v-6h-4v6H4V10Z" /></svg>
+            <span>Inicio</span>
+          </a>
+          <a class="enlace-navegacion-inferior" href="Explora.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" /><path d="m15.7 8.3-2.2 5.2-5.2 2.2 2.2-5.2 5.2-2.2Z" /></svg>
+            <span>Explorar</span>
+          </a>
+          <a class="enlace-navegacion-inferior pagina-activa" href="Social.html" aria-current="page">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16v12H9l-5 4V5Z" /><path d="M8 9h8m-8 4h5" /></svg>
+            <span>Mensajes</span>
+          </a>
+          <a class="enlace-navegacion-inferior" href="Favoritos.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 4h12v17l-6-4-6 4V4Z" /></svg>
+            <span>Favoritos</span>
+          </a>
+          <a class="enlace-navegacion-inferior" href="Perfil.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4" /><path d="M4 21v-2a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v2H4Z" /></svg>
+            <span>Perfil</span>
+          </a>
+        </nav>
+      </footer>
+    </div>
+  </body>
+</html>

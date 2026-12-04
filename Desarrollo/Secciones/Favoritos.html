@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Tus espacios de estudio guardados en NIDO." />
+    <title>Favoritos | NIDO</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Open+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+    <script src="../assets/js/main.js" defer></script>
+  </head>
+  <body class="cuerpo-aplicacion">
+    <div class="pantalla-aplicacion pantalla-favoritos">
+      <header class="encabezado-aplicacion">
+        <a class="marca-nido" href="landing-page.html" aria-label="NIDO, inicio">
+          <img src="../assets/Img/LOGO.jpg" alt="" />
+          <span>NIDO</span>
+        </a>
+        <div class="acciones-encabezado">
+          <button class="boton-icono-encabezado" type="button" aria-label="Notificaciones">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9ZM10 21h4" />
+            </svg>
+          </button>
+          <a class="enlace-perfil" href="Perfil.html" aria-label="Ir a mi perfil">C</a>
+        </div>
+      </header>
+
+      <main class="contenido-principal-resultados contenido-principal-favoritos container-fluid" aria-labelledby="favorites-title">
+        <div class="contenedor-resultados">
+          <div class="encabezado-favoritos">
+            <h1 id="favorites-title">Mis favoritos</h1>
+            <p>Guardá los espacios que querés visitar y encontralos acá.</p>
+          </div>
+          <p class="cantidad-resultados cantidad-favoritos" id="favorites-count" role="status" aria-live="polite">
+            0 lugares guardados
+          </p>
+
+          <div class="row g-3 grilla-lugares-resultados grilla-favoritos" id="favorites-place-grid">
+            <article
+              class="col-12 col-md-6 col-lg-4"
+              data-favorite-place
+              data-place-id="atelier-cafe-study-loft"
+              hidden
+            >
+              <div class="tarjeta-lugar">
+                <div class="contenedor-imagen-lugar">
+                  <img
+                    class="imagen-lugar"
+                    src="https://images.unsplash.com/photo-1493857671505-72967e2e2760?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+                    alt="Café luminoso con mesas de estudio, plantas y ventanales"
+                    loading="lazy"
+                  />
+                  <span class="insignia-lugar-verificado">
+                    <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                      <path d="M8 1.5 9.5 3l2.1-.1.7 2 1.8 1.2-.6 2 .6 2-1.8 1.2-.7 2-2.1-.1L8 14.5 6.5 13l-2.1.1-.7-2L2 9.9l.6-2L2 5.9l1.7-1.2.7-2 2.1.1L8 1.5Z" />
+                      <path d="m5.4 8 1.7 1.7 3.5-3.5" />
+                    </svg>
+                    Silencioso verificado
+                  </span>
+                  <button class="boton-guardar-lugar" type="button" data-remove-favorite aria-label="Quitar Atelier Café &amp; Study Loft de favoritos" aria-pressed="true">
+                    <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+                      <path d="M10 17s-7-4.4-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 17 8c0 4.6-7 9-7 9Z" />
+                    </svg>
+                  </button>
+                  <span class="calificacion-lugar">⭐ 4.8 (120)</span>
+                  <span class="distancia-lugar">
+                    <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                      <circle cx="8" cy="6.5" r="4" />
+                      <path d="m5.2 9.4-1.2 4.6 4-2 4 2-1.2-4.6M8 4.5v2l1.5 1" />
+                    </svg>
+                    A 400m <span>•</span> Abierto hasta 22:00
+                  </span>
+                </div>
+                <div class="detalles-lugar">
+                  <h2>Atelier Café &amp; Study Loft</h2>
+                  <p class="direccion-lugar">Gorriti 4920, Palermo <span>•</span> Especial para lecturas profundas y tesis</p>
+                  <ul class="servicios-lugar" aria-label="Servicios">
+                    <li>Wi-Fi 180 Mbps</li>
+                    <li>Enchufes en todas las mesas</li>
+                    <li>Mesas amplias</li>
+                  </ul>
+                  <div class="indicador-ruido-lugar">
+                    <div class="detalle-ruido-lugar"><span>Nivel de ruido: <strong>Muy bajo (32 dB)</strong></span><strong>Zen</strong></div>
+                    <span class="medidor-ruido-lugar" aria-hidden="true"><span style="width: 18%"></span></span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="col-12 col-md-6 col-lg-4"
+              data-favorite-place
+              data-place-id="biblioteca-central-cafe-botanico"
+              hidden
+            >
+              <div class="tarjeta-lugar">
+                <div class="contenedor-imagen-lugar">
+                  <img
+                    class="imagen-lugar"
+                    src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+                    alt="Biblioteca y café con estanterías, mesas y plantas"
+                    loading="lazy"
+                  />
+                  <span class="insignia-lugar-verificado">
+                    <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                      <path d="M8 1.5 9.5 3l2.1-.1.7 2 1.8 1.2-.6 2 .6 2-1.8 1.2-.7 2-2.1-.1L8 14.5 6.5 13l-2.1.1-.7-2L2 9.9l.6-2L2 5.9l1.7-1.2.7-2 2.1.1L8 1.5Z" />
+                      <path d="m5.4 8 1.7 1.7 3.5-3.5" />
+                    </svg>
+                    Murmullo suave verificado
+                  </span>
+                  <button class="boton-guardar-lugar" type="button" data-remove-favorite aria-label="Quitar Biblioteca Central &amp; Café Botánico de favoritos" aria-pressed="true">
+                    <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+                      <path d="M10 17s-7-4.4-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 17 8c0 4.6-7 9-7 9Z" />
+                    </svg>
+                  </button>
+                  <span class="calificacion-lugar">⭐ 4.9 (184)</span>
+                  <span class="distancia-lugar">
+                    <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                      <circle cx="8" cy="6.5" r="4" />
+                      <path d="m5.2 9.4-1.2 4.6 4-2 4 2-1.2-4.6M8 4.5v2l1.5 1" />
+                    </svg>
+                    A 550m <span>•</span> Abierto hasta 21:00
+                  </span>
+                </div>
+                <div class="detalles-lugar">
+                  <h2>Biblioteca Central &amp; Café Botánico</h2>
+                  <p class="direccion-lugar">Pabellón 2, Ciudad Universitaria <span>•</span> Café filtrado y lectura tranquila</p>
+                  <ul class="servicios-lugar" aria-label="Servicios">
+                    <li>Wi-Fi 220 Mbps</li>
+                    <li>Enchufes en todas las mesas</li>
+                    <li>Mesas individuales</li>
+                  </ul>
+                  <div class="indicador-ruido-lugar">
+                    <div class="detalle-ruido-lugar"><span>Nivel de ruido: <strong>Suave (45 dB)</strong></span><strong>Zen</strong></div>
+                    <span class="medidor-ruido-lugar" aria-hidden="true"><span style="width: 15%"></span></span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="col-12 col-md-6 col-lg-4"
+              data-favorite-place
+              data-place-id="patio-verde-cowork-cafe"
+              hidden
+            >
+              <div class="tarjeta-lugar">
+                <div class="contenedor-imagen-lugar">
+                  <img
+                    class="imagen-lugar"
+                    src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+                    alt="Café con mesas de trabajo, luz natural y plantas"
+                    loading="lazy"
+                  />
+                  <span class="insignia-lugar-verificado">
+                    <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                      <path d="M8 1.5 9.5 3l2.1-.1.7 2 1.8 1.2-.6 2 .6 2-1.8 1.2-.7 2-2.1-.1L8 14.5 6.5 13l-2.1.1-.7-2L2 9.9l.6-2L2 5.9l1.7-1.2.7-2 2.1.1L8 1.5Z" />
+                      <path d="m5.4 8 1.7 1.7 3.5-3.5" />
+                    </svg>
+                    Silencioso verificado
+                  </span>
+                  <button class="boton-guardar-lugar" type="button" data-remove-favorite aria-label="Quitar Patio Verde Cowork Café de favoritos" aria-pressed="true">
+                    <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+                      <path d="M10 17s-7-4.4-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 17 8c0 4.6-7 9-7 9Z" />
+                    </svg>
+                  </button>
+                  <span class="calificacion-lugar">⭐ 4.7 (86)</span>
+                  <span class="distancia-lugar">
+                    <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                      <circle cx="8" cy="6.5" r="4" />
+                      <path d="m5.2 9.4-1.2 4.6 4-2 4 2-1.2-4.6M8 4.5v2l1.5 1" />
+                    </svg>
+                    A 650m <span>•</span> Abierto hasta 23:00
+                  </span>
+                </div>
+                <div class="detalles-lugar">
+                  <h2>Patio Verde Cowork Café</h2>
+                  <p class="direccion-lugar">Honduras 5400, Palermo <span>•</span> Espacios individuales y mesas grupales</p>
+                  <ul class="servicios-lugar" aria-label="Servicios">
+                    <li>Wi-Fi 300 Mbps</li>
+                    <li>Enchufes en todas las mesas</li>
+                    <li>Mesas grupales amplias</li>
+                  </ul>
+                  <div class="indicador-ruido-lugar">
+                    <div class="detalle-ruido-lugar"><span>Nivel de ruido: <strong>Muy bajo (38 dB)</strong></span><strong>Zen</strong></div>
+                    <span class="medidor-ruido-lugar" aria-hidden="true"><span style="width: 23%"></span></span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="col-12 col-md-6 col-lg-4"
+              data-favorite-place
+              data-place-id="espacio-de-estudio-uade"
+              hidden
+            >
+              <div class="tarjeta-lugar">
+                <div class="contenedor-imagen-lugar">
+                  <img
+                    class="imagen-lugar"
+                    src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+                    alt="Espacio de estudio compartido de UADE"
+                    loading="lazy"
+                  />
+                  <button class="boton-guardar-lugar" type="button" data-remove-favorite aria-label="Quitar Espacio de estudio UADE de favoritos" aria-pressed="true">
+                    <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+                      <path d="M10 17s-7-4.4-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 17 8c0 4.6-7 9-7 9Z" />
+                    </svg>
+                  </button>
+                </div>
+                <div class="detalles-lugar">
+                  <h2>Espacio de estudio UADE</h2>
+                  <p class="direccion-lugar">Campus Buenos Aires <span>•</span> Mesas compartidas y enchufes</p>
+                  <ul class="servicios-lugar" aria-label="Servicios">
+                    <li>Trabajo grupal</li>
+                    <li>Enchufes libres</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="col-12 col-md-6 col-lg-4"
+              data-favorite-place
+              data-place-id="cafe-facultad"
+              hidden
+            >
+              <div class="tarjeta-lugar">
+                <div class="contenedor-imagen-lugar">
+                  <img
+                    class="imagen-lugar"
+                    src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+                    alt="Mesas y sillas en un espacio tranquilo para estudiar"
+                    loading="lazy"
+                  />
+                  <button class="boton-guardar-lugar" type="button" data-remove-favorite aria-label="Quitar Café Facultad de favoritos" aria-pressed="true">
+                    <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+                      <path d="M10 17s-7-4.4-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 17 8c0 4.6-7 9-7 9Z" />
+                    </svg>
+                  </button>
+                </div>
+                <div class="detalles-lugar">
+                  <h2>Café Facultad</h2>
+                  <p class="direccion-lugar">Avenida Independencia 1280 <span>•</span> Café de especialidad</p>
+                  <ul class="servicios-lugar" aria-label="Servicios">
+                    <li>Espacio silencioso</li>
+                    <li>Enchufes libres</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <p class="estado-sin-resultados estado-sin-favoritos" id="favorites-empty-state" hidden>
+            Todavía no guardaste lugares. Explorá espacios y tocá el corazón para agregarlos acá.
+          </p>
+        </div>
+      </main>
+
+      <footer class="pie-aplicacion">
+        <nav class="navegacion-inferior" aria-label="Navegación principal">
+          <a class="enlace-navegacion-inferior" href="landing-page.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m4 10 8-7 8 7v10h-6v-6h-4v6H4V10Z" /></svg>
+            <span>Inicio</span>
+          </a>
+          <a class="enlace-navegacion-inferior" href="Explora.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" /><path d="m15.7 8.3-2.2 5.2-5.2 2.2 2.2-5.2 5.2-2.2Z" /></svg>
+            <span>Explorar</span>
+          </a>
+          <a class="enlace-navegacion-inferior" href="Social.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16v12H9l-5 4V5Z" /><path d="M8 9h8m-8 4h5" /></svg>
+            <span>Mensajes</span>
+          </a>
+          <a class="enlace-navegacion-inferior pagina-activa" href="Favoritos.html" aria-current="page">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 4h12v17l-6-4-6 4V4Z" /></svg>
+            <span>Favoritos</span>
+          </a>
+          <a class="enlace-navegacion-inferior" href="Perfil.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4" /><path d="M4 21v-2a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v2H4Z" /></svg>
+            <span>Perfil</span>
+          </a>
+        </nav>
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Administrá tu perfil y preferencias de estudio en NIDO." />
+    <title>Mi perfil | NIDO</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Open+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+    <script src="../assets/js/main.js" defer></script>
+  </head>
+  <body class="cuerpo-aplicacion">
+    <div class="pantalla-aplicacion pantalla-perfil">
+      <header class="encabezado-aplicacion">
+        <a class="marca-nido" href="landing-page.html" aria-label="NIDO, inicio">
+          <img src="../assets/Img/LOGO.jpg" alt="" />
+          <span>NIDO</span>
+        </a>
+        <div class="acciones-encabezado">
+          <button class="boton-icono-encabezado" type="button" aria-label="Notificaciones">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9ZM10 21h4" />
+            </svg>
+          </button>
+          <a class="enlace-perfil" href="Perfil.html" aria-label="Ir a mi perfil">C</a>
+        </div>
+      </header>
+
+      <main class="contenido-principal-perfil container-fluid" aria-labelledby="profile-page-title">
+        <div class="contenedor-perfil">
+          <h1 class="visually-hidden" id="profile-page-title">Mi perfil</h1>
+
+          <section class="resumen-perfil" aria-label="Resumen del perfil">
+            <div class="identidad-perfil">
+              <span class="contenedor-foto-perfil">
+                <img
+                  class="foto-perfil"
+                  src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&amp;fit=crop&amp;w=240&amp;h=240&amp;q=85"
+                  alt="Foto de perfil de Sofía Martínez"
+                />
+                <span class="insignia-foto-perfil" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" focusable="false">
+                    <path d="M2 5h2l1-1.5h5L11 5h2v7H2V5Z" />
+                    <circle cx="7.5" cy="8.5" r="2" />
+                  </svg>
+                </span>
+              </span>
+              <h2 id="profile-display-name">Sofía Martínez</h2>
+              <p class="carrera-universidad-perfil" id="profile-display-degree">Diseño Gráfico · FADU, UBA</p>
+              <p class="correo-institucional-verificado">
+                <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                  <path d="M8 1.5 13 3v4c0 3.2-2.1 5.7-5 7.5C5.1 12.7 3 10.2 3 7V3l5-1.5Z" />
+                  <path d="m5.5 7.5 1.6 1.6 3.4-3.4" />
+                </svg>
+                sofia.martinez@fadu.uba.ar
+              </p>
+            </div>
+            <div class="estadisticas-perfil" role="group" aria-label="Actividad en NIDO">
+              <div class="dato-estadistico-perfil">
+                <span class="icono-estadistica-perfil icono-lugares-hallados" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" focusable="false">
+                    <circle cx="10" cy="10" r="7" />
+                    <circle cx="10" cy="10" r="2.5" />
+                    <path d="M10 1.5v3m0 11v3m8.5-8.5h-3m-11 0h-3" />
+                  </svg>
+                </span>
+                <span class="texto-estadistico-perfil"><strong>18</strong><small>Lugares hallados</small></span>
+              </div>
+              <div class="dato-estadistico-perfil">
+                <span class="icono-estadistica-perfil icono-nivel-explorador" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" focusable="false">
+                    <path d="m10 1.5 2.2 5 5.4.5-4 3.6 1.2 5.3-4.8-2.8-4.8 2.8 1.2-5.3-4-3.6 5.4-.5 2.2-5Z" />
+                  </svg>
+                </span>
+                <span class="texto-estadistico-perfil"><strong>Nivel 4</strong><small>Exploradora NIDO</small></span>
+              </div>
+            </div>
+          </section>
+
+          <form id="profile-form" class="formulario-perfil" novalidate>
+            <div class="row g-3 grilla-secciones-perfil">
+              <section class="col-12 col-md-6 seccion-perfil" aria-labelledby="profile-academic-title">
+                <div class="encabezado-seccion-perfil">
+                  <h2 id="profile-academic-title">
+                    <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                      <path d="M2 13.5h12M3.5 13V6m3 7V6m3 7V6m3 7V6M2 5h12L8 2 2 5Z" />
+                    </svg>
+                    Datos Académicos
+                  </h2>
+                  <button type="button" id="profile-edit-button">Editar</button>
+                </div>
+
+                <div class="campos-perfil">
+                  <div class="campo-perfil">
+                    <label for="profile-name">Nombre y Apellido</label>
+                    <input
+                      id="profile-name"
+                      name="name"
+                      type="text"
+                      value="Sofía Martínez"
+                      minlength="3"
+                      maxlength="80"
+                      autocomplete="name"
+                      required
+                    />
+                    <svg class="icono-campo-perfil" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                      <path d="m10.5 3.5 2 2M3 13l2.5-.5 7.8-7.8-2-2-7.8 7.8L3 13Z" />
+                    </svg>
+                  </div>
+
+                  <div class="campo-perfil">
+                    <label for="profile-university">Universidad y Sede Principal</label>
+                    <select id="profile-university" name="university" required>
+                      <option value="" disabled>Seleccioná una universidad</option>
+                      <option value="uba-fadu-ciudad-universitaria" selected>UBA - FADU (Ciudad Universitaria)</option>
+                      <option value="uba-fadu-sede-san-telmo">UBA - FADU (Sede San Telmo)</option>
+                      <option value="uba-fadu-sede-las-heras">UBA - FADU (Sede Las Heras)</option>
+                      <option value="uade">UADE - Universidad Argentina de la Empresa</option>
+                    </select>
+                    <svg class="flecha-selector-universidad" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                      <path d="m4 6 4 4 4-4" />
+                    </svg>
+                  </div>
+
+                  <div class="campo-perfil campo-correo-verificado">
+                    <div class="fila-etiqueta-campo">
+                      <label for="profile-email">Correo Institucional</label>
+                      <span>
+                        <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                          <path d="M8 1.5 13 3v4c0 3.2-2.1 5.7-5 7.5C5.1 12.7 3 10.2 3 7V3l5-1.5Z" />
+                          <path d="m5.5 7.5 1.6 1.6 3.4-3.4" />
+                        </svg>
+                        Verificado
+                      </span>
+                    </div>
+                    <input id="profile-email" type="email" value="sofia.martinez@fadu.uba.ar" readonly />
+                    <svg class="icono-campo-perfil" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                      <rect x="3" y="7" width="10" height="7" rx="1" />
+                      <path d="M5 7V5a3 3 0 0 1 6 0v2m-3 3v1.5" />
+                    </svg>
+                  </div>
+                </div>
+              </section>
+
+              <section class="col-12 col-md-6 seccion-perfil" aria-labelledby="profile-preferences-title">
+                <div class="encabezado-seccion-perfil">
+                  <h2 id="profile-preferences-title">
+                    <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                      <path d="M2 4h12M2 8h12M2 12h12" />
+                      <circle cx="5" cy="4" r="1.5" />
+                      <circle cx="10" cy="8" r="1.5" />
+                      <circle cx="7" cy="12" r="1.5" />
+                    </svg>
+                    Preferencias de Estudio
+                  </h2>
+                </div>
+                <p class="descripcion-seccion-perfil">
+                  NIDO priorizará estos criterios en tus búsquedas automáticas y recomendaciones en el campus.
+                </p>
+
+                <div class="lista-preferencias-estudio">
+                  <label class="opcion-preferencia-estudio">
+                    <span class="icono-preferencia-estudio icono-preferencia-silencio" aria-hidden="true">
+                      <svg viewBox="0 0 18 18" focusable="false">
+                        <path d="M2 7v4h3l5 3V4L5 7H2Zm10-1a4 4 0 0 1 0 6M2 2l14 14" />
+                      </svg>
+                    </span>
+                    <span class="descripcion-preferencia-estudio"><strong>Espacios silenciosos</strong><small>&lt; 45 dB garantizados</small></span>
+                    <input class="entrada-interruptor-preferencia" type="checkbox" role="switch" aria-label="Priorizar espacios silenciosos" data-profile-preference="quiet" checked />
+                    <span class="pista-interruptor-preferencia" aria-hidden="true"></span>
+                  </label>
+                  <label class="opcion-preferencia-estudio">
+                    <span class="icono-preferencia-estudio icono-preferencia-enchufes" aria-hidden="true">
+                      <svg viewBox="0 0 18 18" focusable="false">
+                        <path d="M6 2v5m6-5v5M4 7h10v1a5 5 0 0 1-4.5 5V16h-1v-3A5 5 0 0 1 4 8V7Z" />
+                      </svg>
+                    </span>
+                    <span class="descripcion-preferencia-estudio"><strong>Toma corrientes cercanos</strong><small>Enchufe individual asegurado</small></span>
+                    <input class="entrada-interruptor-preferencia" type="checkbox" role="switch" aria-label="Priorizar lugares con enchufes cercanos" data-profile-preference="outlets" checked />
+                    <span class="pista-interruptor-preferencia" aria-hidden="true"></span>
+                  </label>
+                  <label class="opcion-preferencia-estudio">
+                    <span class="icono-preferencia-estudio icono-preferencia-gratuito" aria-hidden="true">
+                      <svg viewBox="0 0 18 18" focusable="false">
+                        <circle cx="9" cy="9" r="6.5" />
+                        <path d="M11.5 6.5C11 6 10 5.7 9 5.7c-1.3 0-2.2.6-2.2 1.5 0 2.5 4.4 1 4.4 3.5 0 1-.9 1.7-2.3 1.7-1 0-2-.3-2.6-.9M9 4.5v9" />
+                      </svg>
+                    </span>
+                    <span class="descripcion-preferencia-estudio"><strong>Sólo espacios gratuitos</strong><small>Sin consumo obligatorio</small></span>
+                    <input class="entrada-interruptor-preferencia" type="checkbox" role="switch" aria-label="Mostrar solo espacios gratuitos" data-profile-preference="free" checked />
+                    <span class="pista-interruptor-preferencia" aria-hidden="true"></span>
+                  </label>
+                  <label class="opcion-preferencia-estudio">
+                    <span class="icono-preferencia-estudio icono-preferencia-mesas-amplias" aria-hidden="true">
+                      <svg viewBox="0 0 18 18" focusable="false">
+                        <path d="M3 3h12v12H3zM6 6h6v6H6zM1.5 6H3m12 0h1.5M1.5 12H3m12 0h1.5" />
+                      </svg>
+                    </span>
+                    <span class="descripcion-preferencia-estudio"><strong>Mesas amplias / Maquetas</strong><small>Espacio de trabajo extendido</small></span>
+                    <input class="entrada-interruptor-preferencia" type="checkbox" role="switch" aria-label="Priorizar mesas amplias" data-profile-preference="spacious" checked />
+                    <span class="pista-interruptor-preferencia" aria-hidden="true"></span>
+                  </label>
+                </div>
+              </section>
+
+              <section class="col-12 col-md-6 seccion-perfil" aria-labelledby="profile-mode-title">
+                <div class="encabezado-seccion-perfil">
+                  <h2 id="profile-mode-title">
+                    <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                      <circle cx="8" cy="8" r="6" />
+                      <circle cx="8" cy="6" r="2" />
+                      <path d="M4.5 12.5c.6-1.5 1.8-2.3 3.5-2.3s2.9.8 3.5 2.3" />
+                    </svg>
+                    Modo de Estudio Habitual
+                  </h2>
+                </div>
+                <p class="descripcion-seccion-perfil">Ajustá las salas y bibliotecas según tu dinámica.</p>
+
+                <div class="lista-modos-estudio">
+                  <label class="opcion-modo-estudio modo-estudio-seleccionado">
+                    <input type="radio" name="study-mode" value="focus" checked />
+                    <span class="icono-modo-estudio" aria-hidden="true">
+                      <svg viewBox="0 0 18 18" focusable="false">
+                        <circle cx="9" cy="9" r="6.5" />
+                        <circle cx="9" cy="9" r="2" />
+                        <path d="M9 1v2m0 12v2M1 9h2m12 0h2" />
+                      </svg>
+                    </span>
+                    <span class="descripcion-modo-estudio"><strong>Individual / Concentración</strong><small>Cubículos, silencio y foco profundo</small></span>
+                    <span class="indicador-seleccion-modo-estudio" aria-hidden="true"></span>
+                  </label>
+                  <label class="opcion-modo-estudio">
+                    <input type="radio" name="study-mode" value="group" />
+                    <span class="icono-modo-estudio" aria-hidden="true">
+                      <svg viewBox="0 0 18 18" focusable="false">
+                        <circle cx="6" cy="6" r="2.5" />
+                        <circle cx="12.5" cy="7" r="2" />
+                        <path d="M1.8 14c.4-2.4 1.8-3.6 4.2-3.6s3.8 1.2 4.2 3.6m.2-3c2.4-.3 3.8.7 4.2 3" />
+                      </svg>
+                    </span>
+                    <span class="descripcion-modo-estudio"><strong>Grupal / Debates y Tareas</strong><small>Salas con pizarrón y charla permitida</small></span>
+                    <span class="indicador-seleccion-modo-estudio" aria-hidden="true"></span>
+                  </label>
+                  <label class="opcion-modo-estudio">
+                    <input type="radio" name="study-mode" value="mixed" />
+                    <span class="icono-modo-estudio" aria-hidden="true">
+                      <svg viewBox="0 0 18 18" focusable="false">
+                        <path d="M2 4h11m0 0-3-3m3 3-3 3M16 14H5m0 0 3-3m-3 3 3 3" />
+                      </svg>
+                    </span>
+                    <span class="descripcion-modo-estudio"><strong>Mixto / Según el día</strong><small>Equilibrio entre silencioso y cafés concurridos</small></span>
+                    <span class="indicador-seleccion-modo-estudio" aria-hidden="true"></span>
+                  </label>
+                </div>
+              </section>
+
+              <section class="col-12 col-md-6 preferencias-adicionales-perfil" aria-label="Otras preferencias">
+                <details class="bloque-desplegable-perfil">
+                  <summary>
+                    <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                      <path d="M8 1.5 13 3v4c0 3.2-2.1 5.7-5 7.5C5.1 12.7 3 10.2 3 7V3l5-1.5Z" />
+                      <path d="M8 5v3m0 2h.01" />
+                    </svg>
+                    Alertas de disponibilidad de mesas
+                    <span aria-hidden="true">›</span>
+                  </summary>
+                  <label class="opcion-alerta-disponibilidad">
+                    <input id="profile-availability-alerts" type="checkbox" />
+                    <span>Recibir avisos cuando haya mesas disponibles en mis espacios guardados.</span>
+                  </label>
+                </details>
+                <details class="bloque-desplegable-perfil">
+                  <summary>
+                    <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                      <path d="M8 1.5 13 3v4c0 3.2-2.1 5.7-5 7.5C5.1 12.7 3 10.2 3 7V3l5-1.5Z" />
+                      <path d="M5.5 7.5h5M8 5v5" />
+                    </svg>
+                    Políticas del campus y privacidad
+                    <span aria-hidden="true">›</span>
+                  </summary>
+                  <p class="texto-privacidad-perfil">
+                    En esta versión de NIDO, los cambios de perfil y las preferencias de estudio se guardan localmente en este navegador.
+                  </p>
+                </details>
+                <a class="enlace-cerrar-sesion" href="Inicio-sesion.html">
+                  <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                    <path d="M6.5 2H3v12h3.5m3-9 3 3-3 3m3-3H6" />
+                  </svg>
+                  Cerrar sesión
+                </a>
+              </section>
+
+              <div class="col-12 acciones-formulario-perfil">
+                <button class="boton-guardar-perfil" type="submit">
+                  <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                    <path d="M2 2h10l2 2v10H2V2Zm3 0v4h6V2M5 14V9h6v5" />
+                  </svg>
+                  Guardar cambios
+                </button>
+                <button class="boton-restablecer-preferencias" type="button" id="profile-reset-preferences">
+                  <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                    <path d="M13 5V2l-2 2a5.5 5.5 0 1 0 2.3 5.5" />
+                  </svg>
+                  Restablecer preferencias
+                </button>
+                <p class="mensaje-estado-perfil" id="profile-feedback" role="status" aria-live="polite" hidden></p>
+              </div>
+            </div>
+          </form>
+        </div>
+      </main>
+
+      <footer class="pie-aplicacion">
+        <nav class="navegacion-inferior" aria-label="Navegación principal">
+          <a class="enlace-navegacion-inferior" href="landing-page.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m4 10 8-7 8 7v10h-6v-6h-4v6H4V10Z" /></svg>
+            <span>Inicio</span>
+          </a>
+          <a class="enlace-navegacion-inferior" href="Explora.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" /><path d="m15.7 8.3-2.2 5.2-5.2 2.2 2.2-5.2 5.2-2.2Z" /></svg>
+            <span>Explorar</span>
+          </a>
+          <a class="enlace-navegacion-inferior" href="Social.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16v12H9l-5 4V5Z" /><path d="M8 9h8m-8 4h5" /></svg>
+            <span>Mensajes</span>
+          </a>
+          <a class="enlace-navegacion-inferior" href="Favoritos.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 4h12v17l-6-4-6 4V4Z" /></svg>
+            <span>Favoritos</span>
+          </a>
+          <a class="enlace-navegacion-inferior pagina-activa" href="Perfil.html" aria-current="page">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4" /><path d="M4 21v-2a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v2H4Z" /></svg>
+            <span>Perfil</span>
+          </a>
+        </nav>
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Creá tu cuenta NIDO y descubrí espacios tranquilos para estudiar."
+    />
+    <title>Crear cuenta | NIDO</title>
+
+    <!-- Tipografías -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Open+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap 5.3.8 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+    <script src="../assets/js/main.js" defer></script>
+  </head>
+  <body>
+    <div class="pantalla-autenticacion pantalla-crear-cuenta">
+      <header class="encabezado-crear-cuenta">
+        <a
+          class="enlace-volver-landing"
+          href="landing-page.html"
+          aria-label="Volver a la página principal"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path
+              d="m14.5 5-7 7 7 7M8 12h12"
+              fill="none"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="1.7"
+            />
+          </svg>
+          <span class="marca-crear-cuenta">
+            <span class="logo-crear-cuenta" aria-hidden="true">
+              <img src="../assets/Img/LOGO.jpg" alt="" />
+            </span>
+            Crear Cuenta
+          </span>
+        </a>
+        <a class="enlace-iniciar-sesion" href="inicio-sesion.html" aria-label="Ir a iniciar sesión">
+          <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+            <circle cx="10" cy="6.3" r="3" fill="currentColor" />
+            <path d="M4.2 16.4c.3-3.1 2.6-5 5.8-5s5.5 1.9 5.8 5H4.2Z" fill="currentColor" />
+          </svg>
+        </a>
+      </header>
+
+      <nav class="contexto-crear-cuenta" aria-label="Cuenta NIDO">
+        <h1 class="titulo-crear-cuenta" id="create-account-title">Creá tu cuenta</h1>
+        <p class="descripcion-crear-cuenta">
+          Unite a la comunidad de estudiantes y descubrí<br class="d-none d-sm-inline" />
+          dónde estudiar hoy con tranquilidad.
+        </p>
+      </nav>
+
+      <main class="contenido-principal-crear-cuenta container" aria-labelledby="create-account-title">
+        <div class="row justify-content-center">
+          <section class="col-12 col-md-10 col-lg-8 col-xl-7 panel-crear-cuenta">
+            <form class="formulario-crear-cuenta" id="create-account-form" novalidate>
+              <div class="campo-formulario-crear-cuenta">
+                <label class="etiqueta-campo-crear-cuenta" for="create-account-name">
+                  Nombre completo
+                </label>
+                <div class="contenedor-entrada-crear-cuenta">
+                  <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+                    <circle
+                      cx="10"
+                      cy="6.2"
+                      r="2.8"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.4"
+                    />
+                    <path
+                      d="M4.4 16c.2-2.7 2.3-4.3 5.6-4.3s5.4 1.6 5.6 4.3H4.4Z"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-linejoin="round"
+                      stroke-width="1.4"
+                    />
+                  </svg>
+                  <input
+                    class="entrada-crear-cuenta"
+                    id="create-account-name"
+                    name="name"
+                    type="text"
+                    placeholder="Camila Sosa"
+                    autocomplete="name"
+                    aria-describedby="create-account-feedback"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="campo-formulario-crear-cuenta">
+                <div class="fila-etiqueta-campo-crear-cuenta">
+                  <label class="etiqueta-campo-crear-cuenta" for="create-account-email">
+                    Correo electrónico
+                  </label>
+                  <span class="indicador-uso-academico">
+                    <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                      <circle
+                        cx="8"
+                        cy="8"
+                        r="6"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.3"
+                      />
+                      <path
+                        d="M8 7.2v3.5M8 4.9v.2"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-width="1.4"
+                      />
+                    </svg>
+                    Uso académico
+                  </span>
+                </div>
+                <div class="contenedor-entrada-crear-cuenta">
+                  <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+                    <rect
+                      x="3.2"
+                      y="4.5"
+                      width="13.6"
+                      height="11"
+                      rx="1.5"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.4"
+                    />
+                    <path
+                      d="m4.2 5.7 5.8 4.7 5.8-4.7"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="1.4"
+                    />
+                  </svg>
+                  <input
+                    class="entrada-crear-cuenta"
+                    id="create-account-email"
+                    name="email"
+                    type="email"
+                    placeholder="tuemail@facultad.edu.ar"
+                    autocomplete="email"
+                    aria-describedby="create-account-feedback"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="campo-formulario-crear-cuenta">
+                <label class="etiqueta-campo-crear-cuenta" for="create-account-password">
+                  Contraseña
+                </label>
+                <div class="contenedor-entrada-crear-cuenta">
+                  <svg class="icono-candado-crear-cuenta" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+                    <rect
+                      x="4.5"
+                      y="8.5"
+                      width="11"
+                      height="8"
+                      rx="1.4"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                    />
+                    <path
+                      d="M6.8 8.5V6.2a3.2 3.2 0 0 1 6.4 0v2.3"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-width="1.5"
+                    />
+                  </svg>
+                  <input
+                    class="entrada-crear-cuenta"
+                    id="create-account-password"
+                    name="password"
+                    type="password"
+                    placeholder="Mínimo 8 caracteres"
+                    autocomplete="new-password"
+                    aria-describedby="create-account-feedback"
+                    minlength="8"
+                    required
+                  />
+                  <button
+                    class="boton-visibilidad-contraseña-crear-cuenta"
+                    type="button"
+                    data-toggle-password="create-account-password"
+                    aria-label="Mostrar contraseña"
+                    aria-pressed="false"
+                  >
+                    <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+                      <path
+                        d="M2.5 10s2.7-4.4 7.5-4.4 7.5 4.4 7.5 4.4-2.7 4.4-7.5 4.4S2.5 10 2.5 10Z"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="1.4"
+                      />
+                      <circle
+                        cx="10"
+                        cy="10"
+                        r="2"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.4"
+                      />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="campo-formulario-crear-cuenta">
+                <label class="etiqueta-campo-crear-cuenta" for="create-account-confirm">
+                  Confirmar contraseña
+                </label>
+                <div class="contenedor-entrada-crear-cuenta">
+                  <svg class="icono-candado-crear-cuenta" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+                    <rect
+                      x="4.5"
+                      y="8.5"
+                      width="11"
+                      height="8"
+                      rx="1.4"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                    />
+                    <path
+                      d="M6.8 8.5V6.2a3.2 3.2 0 0 1 6.4 0v2.3"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-width="1.5"
+                    />
+                  </svg>
+                  <input
+                    class="entrada-crear-cuenta"
+                    id="create-account-confirm"
+                    name="password-confirmation"
+                    type="password"
+                    placeholder="Repetí tu contraseña"
+                    autocomplete="new-password"
+                    aria-describedby="create-account-feedback"
+                    required
+                  />
+                  <button
+                    class="boton-visibilidad-contraseña-crear-cuenta"
+                    type="button"
+                    data-toggle-password="create-account-confirm"
+                    aria-label="Mostrar confirmación de contraseña"
+                    aria-pressed="false"
+                  >
+                    <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+                      <path
+                        d="M2.5 10s2.7-4.4 7.5-4.4 7.5 4.4 7.5 4.4-2.7 4.4-7.5 4.4S2.5 10 2.5 10Z"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="1.4"
+                      />
+                      <circle
+                        cx="10"
+                        cy="10"
+                        r="2"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.4"
+                      />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="aceptacion-terminos-crear-cuenta">
+                <input id="create-account-terms" name="terms" type="checkbox" required />
+                <span class="casilla-terminos-crear-cuenta" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" focusable="false">
+                    <path
+                      d="m3.5 8.2 2.8 2.7 6.2-6.1"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="1.8"
+                    />
+                  </svg>
+                </span>
+                <span>
+                  <label for="create-account-terms">Acepto los</label>
+                  <button class="boton-enlace-legal-crear-cuenta" type="button" data-action="terms">
+                    Términos y condiciones
+                  </button>
+                  y las
+                  <button class="boton-enlace-legal-crear-cuenta" type="button" data-action="privacy">
+                    Políticas de privacidad
+                  </button>
+                  de NIDO.
+                </span>
+              </div>
+
+              <p
+                class="mensaje-estado-crear-cuenta"
+                id="create-account-feedback"
+                role="alert"
+                aria-live="assertive"
+                hidden
+              ></p>
+
+              <button class="boton-envio-autenticacion boton-crear-cuenta" type="submit">
+                Crear cuenta
+                <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                  <path
+                    d="M3 8h9m-3.5-3.5L12 8l-3.5 3.5"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.5"
+                  />
+                </svg>
+              </button>
+            </form>
+
+            <div class="separador-metodos-registro" aria-hidden="true">
+              <span></span>
+              <p>o registrate con</p>
+              <span></span>
+            </div>
+
+            <button
+              class="boton-continuar-google"
+              type="button"
+              data-action="google"
+              aria-label="Continuar con Google"
+            >
+              <svg class="logo-google" viewBox="0 0 18 18" aria-hidden="true" focusable="false">
+                <path
+                  fill="#4285F4"
+                  d="M17.64 9.2c0-.57-.05-1.12-.15-1.65H9v3.12h4.84a4.14 4.14 0 0 1-1.8 2.72v2.27h2.92c1.71-1.58 2.68-3.91 2.68-6.46Z"
+                />
+                <path
+                  fill="#34A853"
+                  d="M9 18c2.43 0 4.47-.81 5.96-2.2l-2.92-2.27c-.81.54-1.84.86-3.04.86-2.34 0-4.32-1.58-5.03-3.71H.96v2.34A9 9 0 0 0 9 18Z"
+                />
+                <path
+                  fill="#FBBC05"
+                  d="M3.97 10.68A5.4 5.4 0 0 1 3.69 9c0-.58.1-1.14.28-1.68V4.98H.96A9 9 0 0 0 0 9c0 1.45.35 2.82.96 4.02l3.01-2.34Z"
+                />
+                <path
+                  fill="#EA4335"
+                  d="M9 3.58c1.32 0 2.5.45 3.43 1.35l2.57-2.57C13.46.9 11.43 0 9 0A9 9 0 0 0 .96 4.98l3.01 2.34C4.68 5.16 6.66 3.58 9 3.58Z"
+                />
+              </svg>
+              Continuar con Google
+            </button>
+
+            <p class="invitacion-inicio-sesion">
+              ¿Ya tenés cuenta?
+              <a href="inicio-sesion.html">Iniciar sesión</a>
+            </p>
+          </section>
+        </div>
+      </main>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    ></script>
+  </body>
+</html>

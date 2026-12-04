@@ -1,0 +1,15 @@
+Nombre: Tomás Suárez Conde
+Rol Principal: Frontend Developer & UI Implementation
+Responsabilidades: Maquetado semántico en HTML5, arquitectura CSS modular (Styles.css), diseño responsivo Mobile First con Bootstrap y programación de interacciones en JavaScript (filtros dinámicos, gestión de favoritos en localStorage y validaciones de formularios).
+
+
+Nombre: Lucio Viegas
+Rol Principal: UX Researcher & Product Strategist
+Responsabilidades: Definición del Brief y Problem Statement, planificación y ejecución de encuestas y entrevistas a estudiantes universitarios, síntesis de Personas UX, mapeo de stakeholders, definición de flujos de usuario y sitemap.
+
+
+Nombre: Santiago Macchia
+Rol Principal: UI Designer & QA / Documentation
+Responsabilidades: Creación del sistema visual (paleta de colores #4A90E2 / #A8D5BA, tipografías Montserrat y Open Sans), diseño de wireframes de baja y alta fidelidad, control de calidad (QA), pruebas de accesibilidad/contraste y compilación de la documentación del proyecto.
+
+
