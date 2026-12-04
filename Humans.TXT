@@ -1,3 +1,4 @@
+/* TEAM */
 Nombre: Tomás Suárez Conde
 Rol Principal: Frontend Developer & UI Implementation
 Responsabilidades: Maquetado semántico en HTML5, arquitectura CSS modular (Styles.css), diseño responsivo Mobile First con Bootstrap y programación de interacciones en JavaScript (filtros dinámicos, gestión de favoritos en localStorage y validaciones de formularios).
@@ -12,4 +13,53 @@ Nombre: Santiago Macchia
 Rol Principal: UI Designer & QA / Documentation
 Responsabilidades: Creación del sistema visual (paleta de colores #4A90E2 / #A8D5BA, tipografías Montserrat y Open Sans), diseño de wireframes de baja y alta fidelidad, control de calidad (QA), pruebas de accesibilidad/contraste y compilación de la documentación del proyecto.
 
+
+/* SITE */
+Nombre del Proyecto: NIDO - Tu lugar ideal para estudiar fuera de casa
+Última actualización: 2026/11/29
+Estándares: HTML5 Semántico, CSS3 (Flexbox / Grid), JavaScript (ES6+), Bootstrap 5
+Componentes: Google Fonts (Montserrat, Open Sans), Web Storage API (localStorage / sessionStorage)
+Herramientas: Visual Studio Code, Figma, Git
+
+
+
+/* INFORMES INDIVIDUALES */
+
+Informe Individual — Tomás Suárez Conde
+Rol: Frontend Developer & UI Implementation
+Aporte técnico: Mi contribución principal consistió en traducir las definiciones UX y los mockups de NIDO a una aplicación web responsiva funcional. Estructuré las distintas pantallas (Index.html, landing-page.html, Explora.html, Filtros.html, Favoritos.html, Social.html, Conversacion.html, Perfil.html y el flujo de acceso) aplicando HTML5 semántico, Bootstrap 5 y una hoja de estilos unificada (Styles.css) bajo enfoque Mobile First. Asimismo, programé la lógica interactiva en JavaScript (main.js) para los filtros combinados por actividad, nivel de ruido y enchufes, la persistencia de favoritos y preferencias mediante localStorage y sessionStorage, la validación de formularios y la simulación de mensajería estudiantil.   
+Dificultades superadas: El mayor desafío técnico fue evitar la duplicación y colisión de reglas CSS a lo largo de once vistas distintas dentro de un mismo archivo de estilos, asegurando al mismo tiempo una adaptación limpia entre dispositivos móviles, tablets y escritorio. También requirió varias pruebas sincronizar el estado de los filtros avanzados aplicados en Filtros.html con los resultados mostrados en Explora.html y landing-page.html sin depender de un servidor externo.   
+Aprendizajes del proceso colaborativo: Trabajar apoyado en una investigación previa con usuarios reales me permitió comprender el sentido funcional de cada etiqueta, indicador de decibeles o validación antes de escribir código, evitando retrabajos innecesarios. La comunicación constante con Lucio y Santiago fue fundamental para mantener la coherencia visual e incorporar criterios de accesibilidad en cada pantalla.   
+
+Informe Individual — Santiago Macchia
+Mi rol principal dentro del proyecto fue UI Designer y responsable de QA /
+Documentación. Mi participación estuvo enfocada principalmente en el diseño visual del
+sitio y en la revisión general del trabajo realizado.
+Dentro de mis tareas, definí el sistema visual del proyecto, utilizando la paleta de colores
+#4A90E2 y #A8D5BA y las tipografías Montserrat y Open Sans. También participé en el
+desarrollo de wireframes de baja y alta fidelidad, con el objetivo de organizar previamente la
+estructura de las distintas secciones y mantener una estética coherente en todo el sitio.
+Además, colaboré en el maquetado semántico con HTML5 y realicé tareas de control de
+calidad, verificando la correcta visualización de los contenidos, la coherencia entre las
+diferentes páginas y algunos aspectos vinculados con la accesibilidad y el contraste de los
+elementos.
+Una de las principales dificultades fue lograr que las decisiones de diseño pudieran
+adaptarse correctamente al desarrollo técnico. Para resolverlo fue necesario realizar
+distintas revisiones y ajustes a medida que avanzaba el proyecto, especialmente en la
+organización de algunos elementos y en la consistencia visual.
+
+El trabajo colaborativo fue una parte importante del proceso. La división de tareas permitió
+que cada integrante pudiera enfocarse en un área específica y, al mismo tiempo, fue
+necesario mantener una comunicación constante para integrar correctamente el diseño, el
+desarrollo y la documentación. Esto permitió resolver dificultades de manera conjunta y
+llegar a un resultado final más ordenado y consistente.
+
+
+
+Informe Individual - Lucio Viegas
+Durante el desarrollo del proyecto, mi aporte técnico estuvo enfocado principalmente en la investigación de usuarios, la planificación de la experiencia y el desarrollo frontend. Participé en la definición del Brief y del Problem Statement, la elaboración de encuestas y entrevistas a estudiantes universitarios, la creación de Personas UX, el mapeo de stakeholders y la organización de los flujos de usuario y el sitema.
+En cuanto al desarrollo frontend, trabajé en el maquetado semántico utilizando HTML5 y Bootstrap para la construcción de la página web. Ayude a estructurar el contenido y organizar las diferentes secciones mediante etiquetas HTML, mientras que Bootstrap permitió facilitar la construcción de la interfaz y mantener una presentación ordenada y adaptable. El objetivo fue desarrollar una página que respondiera a las necesidades y requisitos planteados previamente por los clientes, teniendo en cuenta sus pedidos y buscando que la navegación y la organización del contenido fueran claras y sencillas.
+Una de las principales dificultades del proyecto fue comprender cuáles eran las necesidades reales de los estudiantes a la hora de buscar un lugar para estudiar. No se trataba solamente de encontrar un espacio disponible, sino de identificar qué características debía tener para resultar cómodo y útil. Por ejemplo, aspectos como la conexión Wi-Fi, los enchufes para cargar dispositivos, la tranquilidad, la iluminación, los horarios, y la disponibilidad de servicios eran cuestiones importantes a tener en cuenta. Otra dificultad fue transformar toda esa información obtenida mediante las encuestas y entrevistas en funcionalidades concretas para la aplicación, intentando que la búsqueda de espacios fuera sencilla, práctica y respondiera a lo que los estudiantes realmente necesitaban.
+También representó un desafío organizar la información y definir los distintos flujos de navegación para que cualquier estudiante pudiera utilizar la aplicación de manera intuitiva, encontrar lugares que se adaptaran a sus preferencias y comparar las distintas alternativas. Desde el desarrollo frontend, fue necesario trasladar esas ideas a una estructura visual y funcional, procurando que el diseño de la página acompañara los objetivos del proyecto y cumpliera con los requisitos planteados por los clientes.
+A lo largo del proceso aprendí la importancia de investigar antes de desarrollar, comprender las necesidades reales de los usuarios y planificar correctamente cada etapa.
 
